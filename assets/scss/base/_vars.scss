@@ -1,0 +1,46 @@
+:root {
+    // Paleta de Colores (Tema Oscuro)
+    --bg-body: #141d2f; // Azul muy oscuro (fondo principal)
+    --bg-card: #1e2a47; // Azul oscuro (tarjetas)
+    --bg-hover: #2b3a5e; // Azul ligeramente más claro para hovers
+    --text-main: #ffffff; // Blanco puro
+    --text-secondary: #d0d6f9; // Gris azulado claro
+    --text-tertiary: #8b949e; // Gris apagado para metadatos
+    --color-accent: #0079ff; // Azul brillante (botones/enlaces)
+    --color-accent-light: #60a5fa;
+    --color-success: #2ea043; // Verde éxito
+    --color-success-light: #46c25e;
+    --color-warning: #e6a700; // Amarillo advertencia
+    --color-warning-light: #ffca4d;
+    --color-error: #f74646; // Rojo error
+    --color-error-light: #fa7a7a;
+    --color-info: #58a6ff; // Azul información
+    --color-info-light: #8bc4ff;
+
+    // Tipografía
+    --font-main: 'Space Mono', monospace, sans-serif;
+    --font-size-sm: 13px; // Texto pequeño
+    --font-size-body: 15px;
+    --font-size-lg: 18px; // Texto destacado
+    --font-size-h1: 26px;
+    --font-size-h2: 22px;
+    --font-weight-regular: 400;
+    --font-weight-bold: 700;
+    --line-height-body: 1.6;
+
+    // Espaciado
+    --spacing-sm: 0.5rem; // 8px
+    --spacing-md: 1rem; // 16px
+    --spacing-lg: 1.5rem; // 24px
+    --spacing-xl: 2rem; // 32px
+    --spacing-xxl: 3rem; // 48px
+
+
+    // Bordes
+    --border-radius-main: 15px;
+    --border-radius-sm: 10px;
+    --border-radius-md: 20px;
+    --border-radius-lg: 25px;
+    --border-radius-xl: 30px;
+    --border-radius-xxl: 40px;
+}

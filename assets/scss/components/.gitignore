@@ -1,0 +1,7 @@
+# Archivos de sistema y configuración del editor
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Si en el futuro usas npm
+node_modules/

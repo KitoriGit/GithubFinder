@@ -1,0 +1,41 @@
+// 1. Base (Variables y Reset)
+@use 'base/vars';
+@use 'base/reset';
+
+// 2. Componentes
+@use 'components/search';
+@use 'components/card';
+@use 'components/error';
+@use 'components/recent';
+
+// 3. Estilos
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// Estilos generales del layout
+body {
+    height: 100vh;
+    font-family: var(--font-main);
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    padding: var(--spacing-lg);
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-lg);
+
+    main {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+h1 {
+    text-align: center;
+}

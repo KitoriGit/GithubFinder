@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Perfiles GitHub</title>
+    <!-- Vinculamos el CSS que generará SASS automáticamente -->
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Área del buscador -->
+        <div id="search-container">
+            <h1>GitHub Search</h1>
+            <!-- Aquí inyectaremos o crearemos el input -->
+            <input type="text" id="search-input" placeholder="Buscar usuario...">
+            <button id="search-btn">Buscar</button>
+        </div>
+
+        <!-- Área de resultados -->
+        <div id="profile-card"></div>
+        <div id="recentSearches">
+            <h2>Busquedas recientes</h2>
+            <ul class="recentList"></ul>
+        </div>
+    </main>
+
+    <!-- Importante: type="module" para usar imports/exports -->
+    <script type="module" src="./assets/js/app.js"></script>
+</body>
+
+</html>
